@@ -37,6 +37,16 @@ You can even browse an entire drive direct from your desktop:
 
 Clicking on any folder will open it in Windows Explorer. Clicking on any file will open it, just as if you had double-clicked it in Windows Explorer.
 
+
+You can have a permanent menu item set up to browse any USB [or other removable] drives. Just set up submenu items for each of the usual drive letters that Windows assigns to your USB sticks and plug-in drives:
+
+![usbdrives](https://user-images.githubusercontent.com/22550919/203798092-9e445980-84c7-4a14-aa1a-f98fa07f63a5.png)
+
+Just attach the drive and immediately begin browsing it straight from your desktop. CustomMenu will quickly show which drive letters are not applicable:
+
+![usbdrives2](https://user-images.githubusercontent.com/22550919/203798766-6ae969b4-3e3c-4362-b3f2-09632d8928f7.png)
+
+
 There is no limit to the number of menu items, submenus or submenu items you can have. However, if a submenu has more than 40 items in it, CustomMenu will automatically provide scroll buttons at the bottom of the submenu. Although these buttons _can_ be clicked, if you hover your mouse cursor over either of the buttons, CustomMenu will auto-scroll the submenu. Alternatively, you can use the mouse wheel to quickly scroll up and down the submenu:
 
 ![scrollbuttons](https://user-images.githubusercontent.com/22550919/203773616-4478f6dd-f9e7-414b-9d47-ad10027a7cb3.png)
