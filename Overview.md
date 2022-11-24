@@ -35,6 +35,7 @@ You can even browse an entire drive direct from your desktop:
 
 ![browsedrive](https://user-images.githubusercontent.com/22550919/203776322-76ac47e2-7a19-4ae3-ada9-26320dfe7786.png)
 
+Clicking on any folder will open it in Windows Explorer. Clicking on any file will open, just as if you had double-clicked it in Windows Explorer.
 
 There is no limit to the number of menu items, submenus or submenu items you can have. However, if a submenu has more than 40 items in it, CustomMenu will automatically provide scroll buttons at the bottom of the submenu. Although these buttons _can_ be clicked, if you hover your mouse cursor over either of the buttons, CustomMenu will auto-scroll the submenu. Alternatively, you can use the mouse wheel to quickly scroll up and down the submenu:
 
