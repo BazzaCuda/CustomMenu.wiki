@@ -2,5 +2,60 @@ A brief introduction to CustomMenu.
 
 CustomMenu allows you to build your perfect custom menu, accessible by right-clicking on your Windows desktop. All your favorite programs, files and Windows functions at your fingertips.
 
+![mainmenu](https://user-images.githubusercontent.com/22550919/203765171-dc616d11-42ff-4db2-accc-9a792352baf6.png)
+
 You can create an unlimited number of menu items, and an unlimited number of submenus which themselves have an unlimited number of menu items and submenus. Right from the start this a major improvement over the standard Windows desktop menu which only allows one level of submenus, and those submenus are limited to just 16 menu items.
 
+![submenu](https://user-images.githubusercontent.com/22550919/203765487-4c487683-c38a-4932-8fe4-2bb659295856.png)
+
+Right-clicking on any menu will open the CustomMenu Configuration ("Config") window. This window is rich in functionality to make building your menu, selecting the required command files, and assigning icons, an absolute pleasure.
+
+ 
+![config](https://user-images.githubusercontent.com/22550919/203765967-81d08a21-04c9-4fc7-adf2-a67f34eb205f.png)
+
+The config window supports full drag-and-drop from Windows Explorer. Any number of files can be dropped on the menu tree on the left and CustomMenu will create a menu item for each one. As well as executables, you can drag and drop shortcuts onto the Config window and CustomMenu will extract the details and automatically fill in the edit boxes for you.
+
+You can also drag and drop files and folders onto the Icon File, Command and Directory edit boxes.
+
+CustomMenu comes with it's own Icon Explorer which allows you to browse your entire computer for files which contain icons that you can make use of; for example "shell32.dll" in the Windows\Sytem32 folder.
+
+![iconexplorer](https://user-images.githubusercontent.com/22550919/203767585-6670ba35-eb22-4fd1-aaee-b52cd1e6f5ae.png)
+
+You can even browse folders and, if you wish, subfolders, direct from your desktop, with options to limit what types of files are displayed in the submenus.
+
+For example, here is a Downloads folder, limited to showing only *.pdf files and no subfolders:
+
+![browsepdfs](https://user-images.githubusercontent.com/22550919/203770344-d463b65c-8ac0-42fb-ac84-0c597fb008ba.png)
+
+Alternatively, you can include subfolders and CustomMenu will become a live disk-browsing facility, with a submenu for every subfolder it finds:
+
+![browsesubfolders](https://user-images.githubusercontent.com/22550919/203771441-0155a340-2892-4dac-b4d0-1925adf1cdf3.png)
+
+You can even browse an entire drive direct from your desktop:
+
+![browsedrive](https://user-images.githubusercontent.com/22550919/203776322-76ac47e2-7a19-4ae3-ada9-26320dfe7786.png)
+
+
+There is no limit to the number of menu items, submenus or submenu items you can have. However, if a submenu has more than 40 items in it, CustomMenu will automatically provide scroll buttons at the bottom of the submenu. Although these buttons can be clicked, if you hover your mouse cursor over either of the buttons, CustomMenu will auto-scroll the submenu. Alternatively, you can use the mouse wheel to quickly scroll up and down the submenu:
+
+![scrollbuttons](https://user-images.githubusercontent.com/22550919/203773616-4478f6dd-f9e7-414b-9d47-ad10027a7cb3.png)
+
+CustomMenu provides a wealth (literally hundreds) of Windows settings, Control Panel applets, Shell commands, etc. at your fingertips, with numerous categories from which to quickly select and create a menu item:
+
+![windowsettings](https://user-images.githubusercontent.com/22550919/203774732-18ad5966-07f4-4d84-b16d-8107acf50704.png)
+
+While customizing your menu in the Config window, and having saved any changes, you can test your menu directly from the Config window by clicking the "Show Menu" button. The fully-working menu will display alongside the Config window:
+
+![showmenubutton](https://user-images.githubusercontent.com/22550919/203775668-6d473edb-4a39-4139-a806-4a74fa5f8890.png)
+
+Having created your custom menu you can, if you wish, replace the static part of the normal Windows desktop context menu with your custom menu by clicking the "Write to Desktop Menu" button. A backup .reg file of you current desktop menu will be created first.
+
+![writetoregistry](https://user-images.githubusercontent.com/22550919/203777020-bec5870f-f74a-42ea-a11c-fe131eb849b4.png)
+
+Windows will still add its own context-sensitive items and any other context items that you have registered. But the top of the menu will be your custom menu.
+
+Your custom menu will be displayed whenever you right-click anywhere on the desktop. The Windows desktop menu can still be accessed at any time, holding down a CTRL key and right-clicking the desktop. Also, when the CustomMenu config window is open, a right-click on the desktop will show the Windows desktop menu.
+
+Hopefully, this quick overview has given you a taste for what CustomMenu can achieve. Version 0.9 (pre-release) is in the final testing stage and will be release shortly for you to try out and provide feedback.
+
+Exciting times!
