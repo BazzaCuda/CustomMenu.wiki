@@ -36,7 +36,7 @@ You can even browse an entire drive direct from your desktop:
 ![browsedrive](https://user-images.githubusercontent.com/22550919/203776322-76ac47e2-7a19-4ae3-ada9-26320dfe7786.png)
 
 
-There is no limit to the number of menu items, submenus or submenu items you can have. However, if a submenu has more than 40 items in it, CustomMenu will automatically provide scroll buttons at the bottom of the submenu. Although these buttons can be clicked, if you hover your mouse cursor over either of the buttons, CustomMenu will auto-scroll the submenu. Alternatively, you can use the mouse wheel to quickly scroll up and down the submenu:
+There is no limit to the number of menu items, submenus or submenu items you can have. However, if a submenu has more than 40 items in it, CustomMenu will automatically provide scroll buttons at the bottom of the submenu. Although these buttons _can_ be clicked, if you hover your mouse cursor over either of the buttons, CustomMenu will auto-scroll the submenu. Alternatively, you can use the mouse wheel to quickly scroll up and down the submenu:
 
 ![scrollbuttons](https://user-images.githubusercontent.com/22550919/203773616-4478f6dd-f9e7-414b-9d47-ad10027a7cb3.png)
 
@@ -54,8 +54,8 @@ Having created your custom menu you can, if you wish, replace the static part of
 
 Windows will still add its own context-sensitive items and any other context items that you have registered. But the top of the menu will be your custom menu.
 
-Your custom menu will be displayed whenever you right-click anywhere on the desktop. The Windows desktop menu can still be accessed at any time, holding down a CTRL key and right-clicking the desktop. Also, when the CustomMenu config window is open, a right-click on the desktop will show the Windows desktop menu.
+Your custom menu will be displayed whenever you right-click anywhere on the desktop. The Windows desktop menu can still be accessed at any time by holding down a CTRL key and right-clicking the desktop. Also, whenever the CustomMenu config window is open, a right-click on the desktop will always show the Windows desktop menu.
 
-Hopefully, this quick overview has given you a taste for what CustomMenu can achieve. Version 0.9 (pre-release) is in the final testing stage and will be release shortly for you to try out and provide feedback.
+Hopefully, this quick overview has given you a taste for what CustomMenu can achieve. Version 0.9 (pre-release) is in the final testing stage and will be released shortly for you to try out and provide feedback.
 
 Exciting times!
