@@ -49,7 +49,8 @@ Just attach the drive and immediately begin browsing it straight from your deskt
 
 There is no limit to the number of menu items, submenus or submenu items you can have. However, if a submenu has more than 40 items in it, CustomMenu will automatically provide scroll buttons at the bottom of the submenu. Although these buttons _can_ be clicked, if you hover your mouse cursor over either of the buttons, CustomMenu will auto-scroll the submenu. Alternatively, you can use the mouse wheel to quickly scroll up and down the submenu:
 
-![scrollbuttons](https://user-images.githubusercontent.com/22550919/203773616-4478f6dd-f9e7-414b-9d47-ad10027a7cb3.png)
+![scrollbars3](https://user-images.githubusercontent.com/22550919/204085717-8e0b8156-e7e5-4cea-9ed1-4c2afc2882f8.jpg)
+
 
 CustomMenu provides a wealth (literally hundreds) of Windows settings, Control Panel applets, Shell commands, etc. at your fingertips, with numerous categories from which to quickly select and create a menu item:
 
