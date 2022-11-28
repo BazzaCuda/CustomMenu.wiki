@@ -1,6 +1,6 @@
 A brief introduction to CustomMenu.
 
-CustomMenu allows you to build your perfect custom menu, accessible by right-clicking on your Windows desktop. All your favorite programs, files and Windows functions at your fingertips.
+CustomMenu allows you to build your perfect custom menu, accessible by right-clicking on your Windows desktop. All your favorite programs, files and Windows functions at your fingertips. A great alternative to the nightmarish clutter of your Windows Start Menu.
 
 ![mainmenu](https://user-images.githubusercontent.com/22550919/203765171-dc616d11-42ff-4db2-accc-9a792352baf6.png)
 
