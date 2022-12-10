@@ -1,6 +1,6 @@
 Getting started creating your dream Windows desktop custom menu couldn't be easier.
 
-Download the zip file from the [Main Page](https://github.com/BazzaCuda/CustomMenu) and unzip **CustomMenu** to a folder of your choice.
+Download the latest version from the [Releases](https://github.com/BazzaCuda/CustomMenu/releases) page and unzip **CustomMenu** to a folder of your choice.
 
 When you run _CustomMenu.exe_ it will display an icon in your system tray and a minimal _CustomMenu.ini_ will be created.
 
