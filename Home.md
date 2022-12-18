@@ -4,9 +4,7 @@ Here will be many, many pages describing features and helpful tips for building 
 
 A full [Overview](https://github.com/BazzaCuda/CustomMenu/wiki/Overview) is now available.
 
-Coming very soon.
-
-In the meantime, here's a short preview...
+Here's a quick preview of what's possible:
 
 ![Clipboard Image (9)](https://user-images.githubusercontent.com/22550919/202876315-fe8409a0-4b4f-49f8-8e63-0742b8361d9b.jpg)
 
