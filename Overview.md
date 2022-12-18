@@ -70,6 +70,8 @@ Windows will still add its own context-sensitive items and any other context ite
 
 Your custom menu will be displayed whenever you right-click anywhere on the desktop. The Windows desktop menu can still be accessed at any time by holding down a CTRL key and right-clicking the desktop. Also, whenever the **CustomMenu** config window is open, a right-click on the desktop will always show the Windows desktop menu.
 
-Hopefully, this quick overview has given you a taste for what **CustomMenu** can achieve. Version 0.9 (pre-release) is in the final testing stage and will be released shortly for you to try out and provide feedback.
+Hopefully, this quick overview has given you a taste for what **CustomMenu** can achieve. 
+
+Version 0.9 (near-production, pre-release) is now available. See https://github.com/BazzaCuda/CustomMenu/wiki/Getting-Started.
 
 Exciting times!
