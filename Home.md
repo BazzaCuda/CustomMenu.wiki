@@ -2,6 +2,8 @@ Welcome to the CustomMenu wiki!
 
 Here will be many, many pages describing features and helpful tips for building your ultimate custom menu for the Windows desktop.
 
+(Feel free to request additional topics in [Discussions](https://github.com/BazzaCuda/CustomMenu/discussions).)
+
 A full [Overview](https://github.com/BazzaCuda/CustomMenu/wiki/Overview) is now available.
 
 Here's a quick preview of what's possible:
