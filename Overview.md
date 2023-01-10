@@ -62,6 +62,8 @@ While customizing your menu in the Config window, and having saved any changes, 
 
 ![showmenubutton](https://user-images.githubusercontent.com/22550919/203775668-6d473edb-4a39-4139-a806-4a74fa5f8890.png)
 
+_(hint: use the ESCape key to close the menu and re-enable the config window)_
+
 Having created your custom menu you can, if you wish, replace the static part of the normal Windows desktop context menu with your custom menu by clicking the "Write to Desktop Menu" button. A backup .reg file of you current desktop menu will be created first.
 
 ![writetoregistry](https://user-images.githubusercontent.com/22550919/203777020-bec5870f-f74a-42ea-a11c-fe131eb849b4.png)
