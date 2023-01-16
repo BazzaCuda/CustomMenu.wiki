@@ -32,5 +32,8 @@ Running the mouse over each drive submenu will quickly show which drive letters 
 
 ![usbdrives2](https://user-images.githubusercontent.com/22550919/212705019-2992f169-56d6-44a1-b557-4f7b05a479a2.png)
 
+If you want a menu item which will simply open your file explorer in a particular folder (e.g. your downloads folder), use the following example:
+
+![browsefolder](https://user-images.githubusercontent.com/22550919/212708110-02170359-979e-465d-967d-b9aab709b50a.jpg)
 
 
