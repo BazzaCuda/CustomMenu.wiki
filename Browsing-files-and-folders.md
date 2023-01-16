@@ -21,8 +21,11 @@ You can, if you wish, only show folders (and subfolders) in the submenus. In thi
 
 You can omit certain files by their extension: e.g. "\*.\* -\*.ini"
 
+You can list multiple file extension filters: e.g. "\*.avi \*.pdf \*.zip \*.rar"
+
 To setup a quick way to browse any USB drives you might mount, do the following:
 ![browseusbdrives](https://user-images.githubusercontent.com/22550919/212704335-88c6f66a-4b11-45e1-a064-d3ba674bc5be.jpg)
+
 
 Create a submenu for each of the most common drive letters that Windows uses for your drives:
 
