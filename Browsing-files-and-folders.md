@@ -20,3 +20,17 @@ If the Parameters edit box is empty, **CustomMenu** will default to "\*.\* -fold
 You can, if you wish, only show folders (and subfolders) in the submenus. In this case you would specify "+folders -files".
 
 You can omit certain files by their extension: e.g. "\*.\* -\*.ini"
+
+To setup a quick way to browse any USB drives you might mount, do the following:
+![browseusbdrives](https://user-images.githubusercontent.com/22550919/212704335-88c6f66a-4b11-45e1-a064-d3ba674bc5be.jpg)
+
+Create a submenu for each of the most common drive letters that Windows uses for your drives:
+
+![usbdrives](https://user-images.githubusercontent.com/22550919/212704656-1a375a9c-0d2f-42d4-bb7e-dea83614094c.png)
+
+Running the mouse over each drive submenu will quickly show which drive letters are currently in use:
+
+![usbdrives2](https://user-images.githubusercontent.com/22550919/212705019-2992f169-56d6-44a1-b557-4f7b05a479a2.png)
+
+
+
