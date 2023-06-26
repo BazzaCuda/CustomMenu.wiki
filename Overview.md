@@ -74,6 +74,8 @@ Your custom menu will be displayed whenever you right-click anywhere on the desk
 
 Hopefully, this quick overview has given you a taste for what **CustomMenu** can achieve. 
 
-Version 0.9 (near-production, pre-release) is now available. See https://github.com/BazzaCuda/CustomMenu/wiki/Getting-Started.
+The latest version can be downloaded from the Releases page: https://github.com/BazzaCuda/CustomMenu/releases
 
-Exciting times!
+See also Getting Started: https://github.com/BazzaCuda/CustomMenu/wiki/Getting-Started
+
+Any issues, questions or suggestions, drop a comment in Discussions: https://github.com/BazzaCuda/CustomMenu/discussions 
