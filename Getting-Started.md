@@ -22,6 +22,8 @@ If you save the config like this so that the .ini file is empty, a right-click o
 
 You can add new menu items either by dragging and dropping them onto the tree panel on the left or by clicking the + button to add a new menu item to the tree and then clicking the browse button next to the Command edit box to locate the file to be launched.
 
+**TIP**: You can select all the shortcuts on your desktop and drop them onto the panel on the left. **CustomMenu** will create a menu item for each shortcut with the correct icon, parameters and startup directory. Hey Presto! A working menu in seconds.
+
 Dropping executables, for example, onto the menu tree will result in the normal full ("absolute") path to that executable being recorded, including the drive letter.
 If you wish to have **CustomMenu** use relative paths, you can hold down a SHIFT key when dropping the file(s) onto the tree.
 This is useful when creating a custom menu to be run from a USB stick/drive where the drive letter may be different each time the USB stick/drive is inserted.
