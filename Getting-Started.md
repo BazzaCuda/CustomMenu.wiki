@@ -6,11 +6,7 @@ When you run _CustomMenu.exe_ it will display an icon in your system tray and a 
 
 _**(NB. To get to your normal Windows desktop menu at any time, hold down a CTRL key and Right-Click the desktop)**_
 
-Right-click anywhere on your desktop and this single menu item will appear:
-
-![clickme](https://user-images.githubusercontent.com/22550919/206858916-3976fca1-6b4a-4dee-a116-0e9b8f214076.png)
-
-Right-click this item to open **CustomMenu**'s config window:
+Right-click anywhere on your desktop to open **CustomMenu**'s config window:
 
 ![minimalConfig](https://user-images.githubusercontent.com/22550919/206858957-de76f42f-2f02-4ebd-9b2b-5ee1db31c12f.png)
 
